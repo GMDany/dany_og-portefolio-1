@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>OG'DEV — Développeur Web · Bénin</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Outfit:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- CURSEUR -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursor-ring"></div>
+
+    <!-- NAV -->
+    <nav>
+      <div class="nav-logo">OG'DEV<span>.</span></div>
+      <ul class="nav-links">
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="https://wa.me/22995008565" class="nav-cta"
+        >Parlons de votre projet</a
+      >
+      <div class="burger" id="burger">
+        <span></span><span></span><span></span>
+      </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="hero-grid-lines"></div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Développeur Web · Bénin</p>
+        <h1>
+          <span class="line"><span>Sites web</span></span>
+          <span class="line"
+            ><span>pour les <em>entreprises</em></span></span
+          >
+          <span class="line"><span>du Bénin</span></span>
+        </h1>
+        <p class="hero-desc">
+          Je crée des sites vitrines professionnels pour les commerces,
+          professionnels de santé et restaurateurs de Cotonou et du Bénin —
+          rapides, modernes et adaptés au mobile.
+        </p>
+        <div class="hero-actions">
+          <a href="#projets" class="btn-or">Voir mes réalisations</a>
+          <a href="#contact" class="btn-ghost-or">Demander un site gratuit</a>
+        </div>
+      </div>
+      <div class="hero-scroll">
+        <div class="scroll-line"></div>
+        <span>Défiler</span>
+      </div>
+    </section>
+
+    <!-- STATS -->
+    <div class="stats">
+      <div class="stat">
+        <div class="stat-num" id="counter-projets">0</div>
+        <div class="stat-lbl">Sites réalisés</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">100%</div>
+        <div class="stat-lbl">Responsive mobile</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">7J</div>
+        <div class="stat-lbl">Délai de livraison</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">0 F</div>
+        <div class="stat-lbl">Création offerte</div>
+      </div>
+    </div>
+
+    <!-- PROJETS -->
+    <section class="projets" id="projets">
+      <div class="section-header">
+        <div>
+          <p class="section-eyebrow">Portfolio</p>
+          <h2 class="section-title">Mes <em>réalisations</em></h2>
+        </div>
+        <div class="filter-tabs">
+          <button class="filter-tab active" data-filter="all">Tous</button>
+          <button class="filter-tab" data-filter="restaurant">
+            Restauration
+          </button>
+          <!-- <button class="filter-tab" data-filter="medecine">Santé</button> -->
+          <button class="filter-tab" data-filter="commerce">Commerce</button>
+          <button class="filter-tab" data-filter="immobilier">
+            Immobilier
+          </button>
+          <button class="filter-tab" data-filter="voyage">Voyage</button>
+          <button class="filter-tab" data-filter="securite">Sécurité</button>
+        </div>
+      </div>
+
+      <div class="projets-grid" id="projets-grid">
+        <!-- ══ PROJET 1 ══ Remplacer l'URL Netlify et les infos ══ -->
+        <article class="projet-card" data-category="restaurant">
+          <div class="projet-preview">
+            <iframe
+              src="https://gleeful-truffle-3391b5.netlify.app"
+              loading="lazy"
+              title="Projet 1"
+            ></iframe>
+            <div class="projet-preview-overlay"></div>
+          </div>
+          <div class="projet-body">
+            <div class="projet-tags">
+              <span class="tag restaurant">Restauration</span>
+              <span class="tag">HTML · CSS</span>
+            </div>
+            <h3 class="projet-nom">L'Atelier Doré</h3>
+            <p class="projet-desc">
+              Site vitrine pour restaurant. Présentation du menu, horaires et
+              contact WhatsApp.
+            </p>
+            <div class="projet-footer">
+              <a
+                href="https://gleeful-truffle-3391b5.netlify.app"
+                target="_blank"
+                rel="noopener"
+                class="voir-site"
+                >Voir le site</a
+              >
+              <span class="projet-annee">2025</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ══ PROJET 2 ══ -->
+        <!-- <article class="projet-card" data-category="medecine">
+          <div class="projet-preview">
+            <iframe
+              src="https://VOTRE-PROJET-2.netlify.app"
+              loading="lazy"
+              title="Projet 2"
+            ></iframe>
+            <div class="projet-preview-overlay"></div>
+          </div>
+          <div class="projet-body">
+            <div class="projet-tags">
+              <span class="tag medecine">Santé</span>
+              <span class="tag">HTML · CSS</span>
+            </div>
+            <h3 class="projet-nom">Pharmacie des Arcades</h3>
+            <p class="projet-desc">
+              Site vitrine pour Pharmacie. Présentation des spécialités,
+              parcours et prise de rendez-vous via WhatsApp.
+            </p>
+            <div class="projet-footer">
+              <a
+                href="https://VOTRE-PROJET-2.netlify.app"
+                target="_blank"
+                rel="noopener"
+                class="voir-site"
+                >Voir le site</a
+              >
+              <span class="projet-annee">2025</span>
+            </div>
+          </div>
+        </article> -->
+
+        <!-- ══ PROJET 3 ══ -->
+        <article class="projet-card" data-category="securite">
+          <div class="projet-preview">
+            <iframe
+              src="https://imaginative-pavlova-5186d8.netlify.app"
+              loading="lazy"
+              title="Projet 3"
+            ></iframe>
+            <div class="projet-preview-overlay"></div>
+          </div>
+          <div class="projet-body">
+            <div class="projet-tags">
+              <span class="tag securite">Sécurité</span>
+              <span class="tag">HTML · CSS</span>
+            </div>
+            <h3 class="projet-nom">Sentinel</h3>
+            <p class="projet-desc">
+              Site vitrine pour Agence de Sécurité. Présentation des services,
+              promotions et contact via WhatsApp.
+            </p>
+            <div class="projet-footer">
+              <a
+                href="https://imaginative-pavlova-5186d8.netlify.app"
+                target="_blank"
+                rel="noopener"
+                class="voir-site"
+                >Voir le site</a
+              >
+              <span class="projet-annee">2025</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ══ PROJET 4 ══ -->
+        <article class="projet-card" data-category="commerce">
+          <div class="projet-preview">
+            <iframe
+              src="https://shimmering-selkie-35144a.netlify.app"
+              loading="lazy"
+              title="Projet 4"
+            ></iframe>
+            <div class="projet-preview-overlay"></div>
+          </div>
+          <div class="projet-body">
+            <div class="projet-tags">
+              <span class="tag commerce">Commerce</span>
+              <span class="tag">HTML · CSS</span>
+            </div>
+            <h3 class="projet-nom">Mono</h3>
+            <p class="projet-desc">
+              Site vitrine pour boutique. Présentation des produits, promotions
+              et commande via WhatsApp.
+            </p>
+            <div class="projet-footer">
+              <a
+                href="https://shimmering-selkie-35144a.netlify.app"
+                target="_blank"
+                rel="noopener"
+                class="voir-site"
+                >Voir le site</a
+              >
+              <span class="projet-annee">2025</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ══ PROJET 5 ══ -->
+        <article class="projet-card" data-category="commerce">
+          <div class="projet-preview">
+            <iframe
+              src="https://rad-biscotti-f3b950.netlify.app"
+              loading="lazy"
+              title="Projet 5"
+            ></iframe>
+            <div class="projet-preview-overlay"></div>
+          </div>
+          <div class="projet-body">
+            <div class="projet-tags">
+              <span class="tag commerce">Commerce</span>
+              <span class="tag">HTML · CSS</span>
+            </div>
+            <h3 class="projet-nom">Folk</h3>
+            <p class="projet-desc">
+              Site vitrine pour boutique. Présentation des produits, promotions
+              et commande via WhatsApp.
+            </p>
+            <div class="projet-footer">
+              <a
+                href="https://rad-biscotti-f3b950.netlify.app"
+                target="_blank"
+                rel="noopener"
+                class="voir-site"
+                >Voir le site</a
+              >
+              <span class="projet-annee">2025</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ══ PROJET 6 ══ -->
+
+        <article class="projet-card" data-category="voyage">
+          <div class="projet-preview">
+            <iframe
+              src="https://deft-donut-004ff4.netlify.app"
+              loading="lazy"
+              title="Projet 6"
+            ></iframe>
+            <div class="projet-preview-overlay"></div>
+          </div>
+          <div class="projet-body">
+            <div class="projet-tags">
+              <span class="tag voyage">Voyage</span>
+              <span class="tag">HTML · CSS</span>
+            </div>
+            <h3 class="projet-nom">Horizons</h3>
+            <p class="projet-desc">
+              Site vitrine pour Agende de voyage. Présentation des destinations,
+              promotions et contact via WhatsApp.
+            </p>
+            <div class="projet-footer">
+              <a
+                href="https://deft-donut-004ff4.netlify.app"
+                target="_blank"
+                rel="noopener"
+                class="voir-site"
+                >Voir le site</a
+              >
+              <span class="projet-annee">2025</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- ══ PROJET ?? ══ Dupliquer ce bloc pour ajouter d'autres projets ══ -->
+        <article class="projet-card" data-category="immobilier">
+          <div class="projet-preview">
+            <iframe
+              src="https://poetic-khapse-00848f.netlify.app/"
+              loading="lazy"
+              title="Projet 4"
+            ></iframe>
+            <div class="projet-preview-overlay"></div>
+          </div>
+          <div class="projet-body">
+            <div class="projet-tags">
+              <span class="tag immobilier">Immobilier</span>
+              <span class="tag">HTML · CSS</span>
+            </div>
+            <h3 class="projet-nom">Bernier & Associés</h3>
+            <p class="projet-desc">
+              Site vitrine pour Agence Immobilière. Présentation des maisons,
+              offres disponibles et commande via WhatsApp.
+            </p>
+            <div class="projet-footer">
+              <a
+                href="https://poetic-khapse-00848f.netlify.app/"
+                target="_blank"
+                rel="noopener"
+                class="voir-site"
+                >Voir le site</a
+              >
+              <span class="projet-annee">2025</span>
+            </div>
+          </div>
+        </article>
+      </div>
+      <!-- /projets-grid -->
+    </section>
+
+    <!-- SERVICES -->
+    <section class="services" id="services">
+      <div>
+        <p class="section-eyebrow">Ce que je propose</p>
+        <h2 class="section-title">Mes <em>services</em></h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-item">
+          <div class="service-num">01</div>
+          <div class="service-titre">Création de site vitrine</div>
+          <div class="service-desc">
+            Design moderne, responsive mobile, intégration WhatsApp. Livré en 7
+            jours. <strong style="color: var(--or)">Offerte.</strong>
+          </div>
+        </div>
+        <div class="service-item">
+          <div class="service-num">02</div>
+          <div class="service-titre">Nom de domaine</div>
+          <div class="service-desc">
+            Enregistrement et gestion de votre domaine (.com, .bj...).
+            Renouvellement annuel à 15 €.
+          </div>
+        </div>
+        <div class="service-item">
+          <div class="service-num">03</div>
+          <div class="service-titre">Hébergement</div>
+          <div class="service-desc">
+            Serveur rapide et sécurisé, sauvegarde mensuelle, surveillance 24/7.
+            À partir de 7 700 F/mois.
+          </div>
+        </div>
+        <div class="service-item">
+          <div class="service-num">04</div>
+          <div class="service-titre">Maintenance</div>
+          <div class="service-desc">
+            Corrections techniques, mises à jour. Intervention sous 72h. Incluse
+            dans l'abonnement.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="contact-left">
+        <p class="section-eyebrow">Travaillons ensemble</p>
+        <h2 class="section-title">Votre site web,<br /><em>offert.</em></h2>
+        <p>
+          Je propose en ce moment la création gratuite de sites vitrines à
+          quelques entreprises de Cotonou, dans le cadre de mon
+          perfectionnement. Vous ne payez rien pour la conception.
+        </p>
+        <div class="contact-infos">
+          <div class="contact-info">
+            <span class="contact-info-icon">📍</span>
+            <span class="contact-info-text"
+              >Bénin — Interventions à distance · Cotonou</span
+            >
+          </div>
+          <div class="contact-info">
+            <span class="contact-info-icon">📞</span>
+            <span class="contact-info-text"
+              ><a href="tel:+2290195008565">+229 01 95 00 85 65</a></span
+            >
+          </div>
+          <div class="contact-info">
+            <span class="contact-info-icon">✉️</span>
+            <span class="contact-info-text"
+              ><a href="mailto:gm.dany07@gmail.com"
+                >gm.dany07@gmail.com</a
+              ></span
+            >
+          </div>
+        </div>
+      </div>
+      <div class="contact-right">
+        <h3>Demander votre<br />site gratuit</h3>
+        <p>
+          Envoyez-moi un message sur WhatsApp. Je vous réponds dans la journée
+          et on commence dès que vous êtes prêt.
+        </p>
+        <a href="https://wa.me/22995008565" class="wa-big" target="_blank">
+          💬 Écrire sur WhatsApp
+        </a>
+        <p style="font-size: 0.78rem; color: rgba(136, 136, 136, 0.5)">
+          Création offerte · Hébergement dès 7 700 F/mois
+        </p>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div class="footer-logo">OG'DEV<span>.</span></div>
+      <p>© 2026 · Développeur Web · Bénin — Tous droits réservés</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
